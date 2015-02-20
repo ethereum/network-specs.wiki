@@ -20,8 +20,7 @@ Features which aren't implemented but should be in poc8 are noted in **bold**. O
 - Go [ ] C++ [ ]: Move capabilities into authentication payload (replaces Hello packet)
 
 ### Framing
-- Go [ ] C++ [ ]: basic frame (replace magic sequence w/frame header)
-- Go [ ] C++ [ ]: move protocol-type into frame header
+- Go [ ] C++ [ ]: basic frame, move protocol-type into frame header (replace magic sequence w/frame header)
 - Go [ ] C++ [ ]: mac of header and frame
 - Go [ ] C++ [ ]: chunking
 - Go [ ] C++ [ ]: *poc9+* sequence-ids for non-chunked packets

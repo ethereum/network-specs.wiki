@@ -25,11 +25,11 @@ Features which aren't implemented but should be in poc8 are noted in **bold**. O
 - Go [ ] C++ [ ]: chunking
 - Go [ ] C++ [ ]: *poc9+* sequence-ids for non-chunked packets
 - Go [ ] C++ [ ]: *poc9+* fair queueing
-- Go [ ] C++ [ ]: poc9 static 1KB frame size
+- Go [ ] C++ [ ]: static 1KB frame size
 - Go [ ] C++ [ ]: *poc9+* dynamic framing
 
 ### Flow Control
-- Go [ ] C++ [ ]: poc9 DeltaUpdate packet
+- Go [ ] C++ [ ]: DeltaUpdate packet
 - Go [ ] C++ [ ]: *poc9+* dynamic framing
 
 ### Encryption

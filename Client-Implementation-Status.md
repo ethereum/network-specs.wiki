@@ -15,26 +15,25 @@ Features which could go into poc9 but which do *not* require wireline protocol c
 - Go [ ] C++ [x]: *poc8* peer protocol maintains an ideal peer count
 
 ### Authentication Handshake
-Go [x] C++ [ ]: Initiation and Acknowledge implemented with ECIES std w/AES128-CTR for symmetric cipher
-Go [ ] C++ [x]: Initiation, Acknowledgement, and Authentication for unknown node
-Go [ ] C++ [ ]: Initiation, Acknowledgement, and Authentication for known node
-Go [ ] C++ [ ]: Derive shared secrets from handshake
-Go [ ] C++ [ ]: Move capabilities into authentication payload (replaces Hello packet)
+- Go [x] C++ [ ]: Initiation and Acknowledge implemented with ECIES std w/AES128-CTR for symmetric cipher
+- Go [ ] C++ [x]: Initiation, Acknowledgement, and Authentication for unknown node
+- Go [ ] C++ [ ]: Initiation, Acknowledgement, and Authentication for known node
+- Go [ ] C++ [ ]: Derive shared secrets from handshake
+- Go [ ] C++ [ ]: Move capabilities into authentication payload (replaces Hello packet)
 
 ### Framing
-Go [ ] C++ [ ]: basic frame (replace magic sequence w/frame header)
-Go [ ] C++ [ ]: move protocol-type into frame header
-Go [ ] C++ [ ]: mac of header and frame
-Go [ ] C++ [ ]: chunking
-Go [ ] C++ [ ]: *poc9+* sequence-ids for non-chunked packets
-Go [ ] C++ [ ]: *poc9+* fair queueing
-Go [ ] C++ [ ]: poc9 static 1KB frame size
-Go [ ] C++ [ ]: *poc9+* dynamic framing
+- Go [ ] C++ [ ]: basic frame (replace magic sequence w/frame header)
+- Go [ ] C++ [ ]: move protocol-type into frame header
+- Go [ ] C++ [ ]: mac of header and frame
+- Go [ ] C++ [ ]: chunking
+- Go [ ] C++ [ ]: *poc9+* sequence-ids for non-chunked packets
+- Go [ ] C++ [ ]: *poc9+* fair queueing
+- Go [ ] C++ [ ]: poc9 static 1KB frame size
+- Go [ ] C++ [ ]: *poc9+* dynamic framing
 
 ### Flow Control
-Go [ ] C++ [ ]: poc9 DeltaUpdate packet
-Go [ ] C++ [ ]: *poc9+* dynamic framing
+- Go [ ] C++ [ ]: poc9 DeltaUpdate packet
+- Go [ ] C++ [ ]: *poc9+* dynamic framing
 
 ### Encryption
-Go [ ] C++ [ ]: *poc9+* encryption (must increment protocol version)
-
+- Go [ ] C++ [ ]: *poc9+* encryption (must increment protocol version)

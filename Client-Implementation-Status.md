@@ -2,17 +2,15 @@
 This page contains a list of major RLPx features and the current status of those features for the Go and C++ clients.
 
 ## Network: poc8/9
-Features which aren't implemented but should be in poc8 are noted in bold. List of features to be implemented for poc9.
-
-Features which could go into poc9 but which do *not* require wireline protocol changes are notated as poc9+.
+Features which aren't implemented but should be in poc8 are noted in **bold**. Otherwise the features is to be implemented in poc9. Features which may go into poc9 but which do *not* require wireline protocol changes are notated as poc9+.
 
 ### Node Discovery
 - Go [x] C++ [x]: Signed Packets
-- Go [x] C++ [ ]: *poc8* idle bucket refresh; for each bucket which hasn't been touched in 3600 seconds, pick a random value in the range of the bucket and perform discovery for that value
-- Go [?] C++ [x]: *poc8* perform discovery protocol with a concurrency of 3
-- Go [?] C++ [x]: *poc8* timeout any packet operation if response is not received within 300ms
+- Go [x] C++ [ ]: **poc8** idle bucket refresh; for each bucket which hasn't been touched in 3600 seconds, pick a random value in the range of the bucket and perform discovery for that value
+- Go [?] C++ [x]: **poc8** perform discovery protocol with a concurrency of 3
+- Go [?] C++ [x]: **poc8** timeout any packet operation if response is not received within 300ms
 - Go [ ] C++ [ ]: discovery performed via 8 bits-per-hop routing
-- Go [ ] C++ [x]: *poc8* peer protocol maintains an ideal peer count
+- Go [ ] C++ [x]: **poc8** peer protocol maintains an ideal peer count
 
 ### Authentication Handshake
 - Go [x] C++ [ ]: Initiation and Acknowledge implemented with ECIES std w/AES128-CTR for symmetric cipher

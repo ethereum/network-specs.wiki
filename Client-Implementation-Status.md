@@ -6,7 +6,7 @@ Features which aren't implemented but should be in poc8 are noted in **bold**. O
 
 ### Node Discovery
 - Go [x] C++ [x]: Signed Packets
-- Go [x] C++ [ ]: **poc8** idle bucket refresh; for each bucket which hasn't been touched in 3600 seconds, pick a random value in the range of the bucket and perform discovery for that value
+- Go [x] C++ [ ]: **poc8** idle bucket refresh: for each bucket which, isn't empty or is empty and furthest away, and which hasn't been touched in 3600 seconds, pick a random value in the range of the bucket and perform discovery for that value
 - Go [x] C++ [x]: **poc8** perform discovery protocol with a concurrency of 3
 - Go [x] C++ [x]: **poc8** timeout any packet operation if response is not received within 300ms
 - Go [ ] C++ [ ]: discovery performed via 8 bits-per-hop routing

@@ -5,6 +5,9 @@ This page contains a list of major RLPx features and the current status of those
 Features which aren't implemented but should be in poc8 are noted in **bold**. Otherwise the features is to be implemented in poc9. Features which may go into poc9 but which do *not* require wireline protocol changes are notated as poc9+.
 
 ### Node Discovery
+- Go [x] C++ [x]: udp addresses determined by socket address of revd Ping packets
+- Go [x] C++ [x]: tcp addresses determined by contents of Ping packet
+- Go [ ] C++ [ ]: tcp addresses are only updated upon receipt of Pong packet
 - Go [x] C++ [x]: Signed Packets
 - Go [x] C++ [ ]: **poc8** idle bucket refresh: for each bucket which, isn't empty or is empty and furthest away, and which hasn't been touched in 3600 seconds, pick a random value in the range of the bucket and perform discovery for that value
 - Go [x] C++ [x]: **poc8** perform discovery protocol with a concurrency of 3

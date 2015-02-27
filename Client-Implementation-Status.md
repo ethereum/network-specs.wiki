@@ -2,7 +2,7 @@
 This page contains a list of major RLPx features and the current status of those features for client implementations.
 
 ## Network: poc8/9
-Features which may go into poc9 but which do *not* require wireline protocol changes are notated as poc9+.
+Features which may go into poc9 but which do not require wireline protocol changes are notated as poc9+ (a version bump will be required).
 
 ### Node Discovery
 - Go [x] C++ [x] Py [ ]: udp addresses determined by socket address of revd Ping packets

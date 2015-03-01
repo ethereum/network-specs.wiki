@@ -13,7 +13,7 @@ Indicators:
 
 
 ###  Robustness
-- in a network with `N=10k` participants: the network must not split with a probability of`P=0.95` if a fraction `F=0.5` of the nodes go down (due to partial network outages or attacks). Node connectivity must at least be `NC=5`. 
+- in a network with `N=10k` participants: the network must not split with a probability of`P=0.95` if a fraction `F=1/3` of the nodes go down (due to partial network outages or attacks). Node connectivity must at least be `NC=4`. 
 
 ### Sybil Attacks
 - in a network with `N` participants: the network must not fail if a fraction `F` of nodes with an average elapsed time `TEavg` since their first appearance, conspire to attack the network. 
@@ -24,7 +24,7 @@ The [results of the simulation](https://docs.google.com/spreadsheets/d/1Xsg0367X
 - looks up the endpoints of nodes with minimized xor distance to the addresses (i.e. one recursive find_node discovery task for each peer) 
 - connect the endpoints
 
-The results gave `avg_peer_count=10.4` as the optimum (within the specified bandwidth, latency, etc.)
+The results gave `avg_peer_count=10.4` as the optimum (within the specified bandwidth, latency, etc.). It allows to propagate messages of size `S=16Kbytes` to all nodes on average in `Tavg=5.4s` and has `Tmax=7.6s` as the worst case. Node connectivity is `NC=4`. 
 
 Sybil attack scenarios were not part of the simulation. 
 

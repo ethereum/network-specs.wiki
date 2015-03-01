@@ -18,3 +18,13 @@ Indicators:
 ### Sybil Attacks
 - in a network with `N` participants: the network must not fail if a fraction `F` of nodes with an average elapsed time `TEavg` since their first appearance, conspire to attack the network. 
 
+## Simulation results
+The [results of the simulation](https://docs.google.com/spreadsheets/d/1Xsg0367XibBCg1HegKoInrarLmU_ozwlBLPatv0hhEY/edit?usp=sharing) of various strategies suggest, that the below peer selection strategy seems to be sufficient regarding above propagation and robustness requirements:
+- calculate N random addresses
+- looks up the endpoints of nodes with minimized xor distance to the addresses (i.e. one recursive find_node discovery task for each peer) 
+- connect the endpoints
+
+The results gave `avg_peer_count=10.4` as the optimum (within the specified bandwidth, latency, etc.)
+
+Sybil attack scenarios were not part of the simulation. 
+

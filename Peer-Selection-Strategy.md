@@ -1,18 +1,9 @@
 ## Requirements
 ### Propagation 
-- in a network with `N` participants: messages of size `S` must be received by all nodes in the network in less than `Tmax` seconds and should be received in less than `Tavg` seconds. Assuming average bandwidth `B` the diameter (worst case) of the network must be less than `Dmax`, the average shortest path length should be less than `SPLmax`. There should be no bottlenecks so, therefore the load centrality of every node must be less than `LCmax`
+- in a network with `N=10k` participants: messages of size `S=16kbytes` must be received by all nodes in the network in less than `Tmax=8` seconds and should be received in less than `Tavg=6` seconds. Assuming average net upload bandwidth `B=100kbytes/s` the diameter (worst case) of the network must be no more than `Dmax=7`, the average shortest path length should be less than `SPLmax=4.5`. 
+The number of peers per node shapes the network properties; higher num_peer settings of a node increase the number of uploads, thus limiting throughput. Low num_peer settings reduce the edges in the network graph, leading to higher avg shortest paths lengths, higher diameter, lower node connectivity and closeness centrality. An optimal peer count can be found by simulating the network.
 
-###  Robustness
-- in a network with `N` participants: the network must not split if a fraction `F` of the node goes down (due to partial network outages or attacks). Node connectivity must be > `NC`. 
-
-### Bandwidth
-- in a network with `N` participants, the bandwidth required by each node should be less than `BWmax`. Therefore the maximum number of peers of each node must be less than `Pmax` while supporting above requirements.
-
-### Sybil Attacks
-- in a network with `N` participants: the network must not fail if a fraction `F` of nodes with an average elapsed time `TEavg` since their first appearance,  conspire to attack the network.
-
-
-### Indicators
+Indicators:
 - `closeness centrality` at a node is 1/average distance to all other nodes  (higher is better).
 - `load centrality` of a node is the fraction of all shortest paths that pass through that node (lower is better)
 - `average shortest path length` of a graph is the average of all shortest paths between any combination of nodes (shorter is better)
@@ -21,5 +12,9 @@
 - `node connectivity` of a graph is the minimum number of node that disconnect the graph (network split) when deleted (higher is better)
 
 
-# Solution
-?
+###  Robustness
+- in a network with `N=10k` participants: the network must not split with a probability of`P=0.95` if a fraction `F=0.5` of the nodes go down (due to partial network outages or attacks). Node connectivity must at least be `NC=5`. 
+
+### Sybil Attacks
+- in a network with `N` participants: the network must not fail if a fraction `F` of nodes with an average elapsed time `TEavg` since their first appearance, conspire to attack the network. 
+

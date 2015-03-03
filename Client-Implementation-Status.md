@@ -4,6 +4,11 @@ This page contains a list of major RLPx features and the current status of those
 ## Network: poc8/9
 Features which may go into poc9 but which do not require wireline protocol changes are notated as poc9+ (a version bump will be required).
 
+#### Known Issues
+* Go,C++ use left128 instead of right128
+* Go,C++ uses full digest of mac xord w/ciphered digest (instead of right128)
+* whether to update mac state after sending mac digest
+
 ### Node Discovery
 - Go [x] C++ [x] Py [ ]: udp addresses determined by socket address of revd Ping packets
 - Go [x] C++ [x] Py [ ]: tcp addresses determined by contents of Ping packet

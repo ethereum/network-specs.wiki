@@ -6,7 +6,6 @@ Features which may go into poc9 but which do not require wireline protocol chang
 
 #### Known Issues
 * Go,C++ uses left128 instead of right128
-* Go,C++ uses full digest of mac xord w/ciphered digest (instead of right128)
 * whether to update mac state after sending mac digest
 
 ### Node Discovery

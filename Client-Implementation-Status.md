@@ -20,11 +20,11 @@ Features which may go into poc9 but which do not require wireline protocol chang
 - Go [ ] C++ [ ] Py [ ]: peer protocol maintains an ideal peer count
 
 ### Authentication Handshake
-- Go [x] C++ [ ] Py [ ]: Initiation and Acknowledge implemented with ECIES std w/AES128-CTR for symmetric cipher
+- Go [x] C++ [x] Py [ ]: Initiation and Acknowledge implemented with ECIES std w/AES128-CTR for symmetric cipher
 - Go [x] C++ [x] Py [ ]: Initiation, Acknowledgement, and Authentication for unknown node
-- Go [x] C++ [ ] Py [ ]: Initiation, Acknowledgement, and Authentication for known node
-- Go [x] C++ [ ] Py [ ]: Derive shared secrets from handshake
-- Go [x] C++ [ ] Py [ ]: Move capabilities into authentication payload (replaces Hello packet)
+- Go [x] C++ [x] Py [ ]: Initiation, Acknowledgement, and Authentication for known node
+- Go [x] C++ [x] Py [ ]: Derive shared secrets from handshake
+- Go [x] C++ [x] Py [ ]: Move capabilities into authentication payload (replaces Hello packet)
 
 ### Framing
 - Go [x] C++ [ ] Py [ ]: basic frame, move protocol-type into frame header (replace magic sequence w/frame header)

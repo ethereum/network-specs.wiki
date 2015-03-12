@@ -17,7 +17,7 @@ Features which may go into poc9 but which do not require wireline protocol chang
 - Go [x] C++ [x] Py [ ]: perform discovery protocol with a concurrency of 3
 - Go [x] C++ [x] Py [ ]: timeout any packet operation if response is not received within 300ms
 - Go [ ] C++ [ ] Py [ ]: discovery performed via 8 bits-per-hop routing
-- Go [ ] C++ [ ] Py [ ]: peer protocol maintains an ideal peer count
+- Go [ ] C++ [x] Py [ ]: peer protocol maintains an ideal peer count
 
 ### Authentication Handshake
 - Go [x] C++ [x] Py [ ]: Initiation and Acknowledge implemented with ECIES std w/AES128-CTR for symmetric cipher
@@ -27,8 +27,8 @@ Features which may go into poc9 but which do not require wireline protocol chang
 - Go [x] C++ [x] Py [ ]: Move capabilities into authentication payload (replaces Hello packet)
 
 ### Framing
-- Go [x] C++ [ ] Py [ ]: basic frame, move protocol-type into frame header (replace magic sequence w/frame header)
-- Go [x] C++ [ ] Py [ ]: mac of header and frame
+- Go [ ] C++ [ ] Py [ ]: basic frame, move protocol-type into frame header (replace magic sequence w/frame header)
+- Go [x] C++ [x] Py [ ]: mac of header and frame
 - Go [ ] C++ [ ] Py [ ]: chunking with static 1KB frame size (requires fair queueing)
 - Go [ ] C++ [ ] Py [ ]: *poc9+* sequence-ids for non-chunked packets
 - Go [ ] C++ [ ] Py [ ]: *poc9+* dynamic framing
@@ -39,4 +39,4 @@ Features which may go into poc9 but which do not require wireline protocol chang
 - Go [ ] C++ [ ] Py [ ]: *poc9+* dynamic framing
 
 ### Encryption
-- Go [x] C++ [ ] Py [ ]: encryption (must increment protocol version)
+- Go [x] C++ [x] Py [ ]: encryption (must increment protocol version)

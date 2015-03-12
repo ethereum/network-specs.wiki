@@ -10,12 +10,12 @@ Features which may go into poc9 but which do not require wireline protocol chang
 
 ### Node Discovery
 - Go [x] C++ [x] Py [ ]: udp addresses determined by socket address of revd Ping packets
-- Go [x] C++ [x] Py [ ]: tcp addresses determined by contents of Ping packet
+- Go [x] C++ [x] Py [x]: tcp addresses determined by contents of Ping packet
 - Go [ ] C++ [ ] Py [ ]: tcp addresses are only updated upon receipt of Pong packet
-- Go [x] C++ [x] Py [ ]: Signed discovery packets
+- Go [x] C++ [x] Py [x]: Signed discovery packets
 - Go [x] C++ [ ] Py [ ]: idle bucket refresh: for each bucket which, isn't empty or is empty and furthest away, and which hasn't been touched in 3600 seconds, pick a random value in the range of the bucket and perform discovery for that value
-- Go [x] C++ [x] Py [ ]: perform discovery protocol with a concurrency of 3
-- Go [x] C++ [x] Py [ ]: timeout any packet operation if response is not received within 300ms
+- Go [x] C++ [x] Py [x]: perform discovery protocol with a concurrency of 3
+- Go [x] C++ [x] Py [x]: timeout any packet operation if response is not received within 300ms
 - Go [ ] C++ [ ] Py [ ]: discovery performed via 8 bits-per-hop routing
 - Go [ ] C++ [x] Py [ ]: peer protocol maintains an ideal peer count
 

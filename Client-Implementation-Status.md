@@ -5,6 +5,7 @@ This page contains a list of major RLPx features and the current status of those
 * Go,C++ uses left128 instead of right128
 * whether to update mac state after sending mac digest
 * C++ client distance is xor(pubkA,pubkB) instead of sha3(pubkA,pubkB)
+* C++ ping/pong timeout isn't checked
 
 ### Node Discovery
 - Go [ ] C++ [ ] Py [ ]: discovery performed via 8 bits-per-hop routing

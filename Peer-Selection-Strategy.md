@@ -1,5 +1,9 @@
-Updated message propagation results: https://docs.google.com/a/ethdev.com/spreadsheets/d/1i9WRNwSdohgQaROKFvA7-wGcV1wI0o3EVQsf1ESVAGQ/edit#gid=0
-----
+Updated message propagation results: 
+https://docs.google.com/a/ethdev.com/spreadsheets/d/1i9WRNwSdohgQaROKFvA7-wGcV1wI0o3EVQsf1ESVAGQ/edit#gid=0
+
+
+***
+
 
 ## Requirements
 ### Propagation 

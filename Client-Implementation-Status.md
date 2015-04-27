@@ -23,11 +23,11 @@ Alex WiP:
 
 
 ### Authentication Handshake
-- Go [x] C++ [x] Py [x]: Initiation and Acknowledge implemented with ECIES std w/AES128-CTR for symmetric cipher
-- Go [x] C++ [x] Py [x]: Initiation, Acknowledgement, and Authentication for unknown node
-- Go [x] C++ [x] Py [ ]: Initiation, Acknowledgement, and Authentication for known node
-- Go [x] C++ [x] Py [x]: Derive shared secrets from handshake
-- Go [x] C++ [x] Py [ ]: Move capabilities into authentication payload (replaces Hello packet)
+* [x] Go 
+* [x] C++
+* [x] Py
+* [ ] Java
+* [ ] JS
 
 ### Framing
 - Go [ ] C++ [ ] Py [x]: basic frame, move protocol-type into frame header (replace magic sequence w/frame header)
@@ -45,4 +45,8 @@ Alex WiP:
 x! py implemented but not active
 
 ### Encryption
-- Go [x] C++ [x] Py [x]: encryption
+* [x] Go 
+* [x] C++
+* [x] Py
+* [ ] Java
+* [ ] JS

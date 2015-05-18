@@ -15,8 +15,8 @@ This page contains a list of major RLPx features and the current status of those
 - Go [x] C++ [x] Py [x]: Signed discovery packets
 - Go [x] C++ [ ] Py [x]: idle bucket refresh: for each bucket which, isn't empty or is empty and furthest away, and which hasn't been touched in 3600 seconds, pick a random value in the range of the bucket and perform discovery for that value
 - Go [x] C++ [x] Py [x]: perform discovery protocol with a concurrency of 3
-- Go [x] C++ [ ] Py [x]: timeout any packet operation if response is not received within 300ms
-- Go [?] C++ [ ] Py [x!]: distance based on xor(sha3(NodeIdA),sha3(NodeIdB))
+- Go [x] C++ [ ] Py [x]: timeout any packet operation if response is not received within 500ms
+- Go [x] C++ [x] Py [x!]: distance based on xor(sha3(NodeIdA),sha3(NodeIdB))
 
 Alex WiP:
 - peer protocol maintains an ideal peer count

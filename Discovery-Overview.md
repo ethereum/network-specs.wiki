@@ -316,8 +316,7 @@ technical modifications indicated by the roadmap
 
 -   ***Topic Discovery*** will be introduced.
 
-<img src="https://raw.githubusercontent.com/wiki/FrankSzendzielarz/devp2p/media/image9.png" width="32" height="32"> An ***ENR*** specification is available here:
-https://github.com/fjl/p2p-drafts/blob/master/discv5-enr.md
+<img src="https://raw.githubusercontent.com/wiki/FrankSzendzielarz/devp2p/media/image9.png" width="32" height="32"> The ***ENR*** specification is available here: https://eips.ethereum.org/EIPS/eip-778
 
 <img src="https://raw.githubusercontent.com/wiki/FrankSzendzielarz/devp2p/media/image9.png" width="32" height="32"> A
 draft ***Topic Discovery*** specification is available here:

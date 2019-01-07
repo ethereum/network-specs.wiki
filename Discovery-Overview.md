@@ -567,5 +567,5 @@ Distilled from the above, the upcoming wire protocol will likely cover:
 
 * New packets for ad registration and discovery
 
-* Most likely, timestamps will be avoided for expiration.
+* Most likely, timestamps/expirations will be avoided.
 

@@ -1,9 +1,4 @@
-Ethereum P2P: "Discovery"
-=========================
-
 Jan 2019
-
-Draft
 
 Overview
 --------

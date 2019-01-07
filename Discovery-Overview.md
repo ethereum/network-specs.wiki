@@ -492,14 +492,12 @@ affected the health of the network:
 ### Libp2p
 
 Possibly because of the similarity with the word "devp2p," it seems that
-in some discussions this term has been misunderstood to be a potential
-protocol suite for future versions of Ethereum.
+in some discussions this term has been misunderstood to be the one and only protocol suite for future versions of Ethereum.
 
 To clarify, Libp2p is a toolset or library with several different
 platform implementations in various stages of development. It evolved
 out of the IPFS project. While Libp2p will most likely be used by some
-client implementers for various aspects of p2p networking, it is neither
-a protocol definition nor component mandated for Ethereum.
+client implementers for various aspects of p2p networking, it is unrelated to devp2p discovery.
 
 <img src="https://raw.githubusercontent.com/wiki/FrankSzendzielarz/devp2p/media/image9.png" width="32" height="32">
 Libp2p features and implementations: https://libp2p.io/implementations/

@@ -46,6 +46,8 @@ roadmap (a.k.a "***discovery v5***").
 
 The symbol <img src="https://raw.githubusercontent.com/wiki/FrankSzendzielarz/devp2p/media/image9.png" width="32" height="32"> shows useful resources for the section.
 
+<u>Underlined text</u> indicates an influence or requirement on the upcoming wire protocol format.
+
 List of relevant terms:
 * [Bonding](#bonding)
 * [Bootnodes](#bootnodes)
@@ -96,7 +98,7 @@ potential peer 'bonded' when the peer does not. Developers must cater
 for this scenario which can cause extra network traffic and code
 complexity.
 
-<img src="https://raw.githubusercontent.com/wiki/FrankSzendzielarz/devp2p/media/image7.png" width="32" height="32"> An alternative to the bonding process is
+<img src="https://raw.githubusercontent.com/wiki/FrankSzendzielarz/devp2p/media/image7.png" width="32" height="32"> An <u>alternative to the bonding process</u> is
 being researched and will be specified in an upcoming wire protocol.
 
 ### Bootnodes
@@ -223,17 +225,17 @@ the above key points in ***discovery v4***.
     after a ***bonding*** process completes. The public key is the id of
     the node, so the local table can be safely updated with the UDP
     packet ('from' fields are ignored, or implementations fill them with
-    garbage) endpoint and recovered node id. However, some consider that
-    a security weakness, as it is easily possible to obtain an Ethereum
-    node id from IP address alone. (Packet verification or at least the
-    way bonding exposes the recoverable id may need to change).
+    garbage) endpoint and recovered node id. However, <u>some consider that
+    a security weakness</u>, as it is easily possible to obtain an Ethereum
+    node id from IP address alone. <u>(Packet verification or at least the
+    way bonding exposes the recoverable id may need to change).</u>
 
 -   ***Kademlia*** cannot be fully implemented as per the guidelines in
     the original Maymounkov and Mazieres papers (see ***Kademlia***)
 
 <img src="https://raw.githubusercontent.com/wiki/FrankSzendzielarz/devp2p/media/image5.png" width="32" height="32"> The new ENR record format suggests that
 networks may opt for mixed id types, eg secp256k1 or some other curve.
-Is this a scenario that should ever be supported? If so, packet
+<u>Is this a scenario that should ever be supported?</u> If so, packet
 signatures will need to be validated after the bonding process is
 complete, once the id and type is known.
 
@@ -282,9 +284,9 @@ used in a colloquial sense to represent the planned new enhancements to
 will be avoided in future. There will just be '***discovery***,' and its
 associated features (***topic*** ***discovery***, etc).
 
-<img src="https://raw.githubusercontent.com/wiki/FrankSzendzielarz/devp2p/media/image3.png" width="32" height="32"> Where possible, existing forward-compatibility
+<img src="https://raw.githubusercontent.com/wiki/FrankSzendzielarz/devp2p/media/image3.png" width="32" height="32"> Where possible, <u>existing forward-compatibility
 will be used to assist with co-existence of the protocol versions and
-features.
+features</u>.
 
 <img src="https://raw.githubusercontent.com/wiki/FrankSzendzielarz/devp2p/media/image3.png" width="32" height="32"> Ethereum 2.0 discovery will use "***discovery
 v5,"*** (though initial development versions may work with ***libp2p
@@ -300,16 +302,16 @@ writing will include the following enhancements along with any other
 technical modifications indicated by the roadmap
 <img src="https://raw.githubusercontent.com/wiki/FrankSzendzielarz/devp2p/media/image7.png" width="32" height="32">symbol in this document:
 
--   ***ENR*** -- Node records (see resources) will be provided instead
-    of the (ip, port, port, id) tuples where possible. At the time of
+-   ***ENR*** -- <u>Node records (see resources) will be provided instead
+    of the (ip, port, port, id) tuples where possible</u>. At the time of
     writing the wire protocol is being written so at this point no
     further details are available on exactly how this achieved.
 
--   Packets will be obfuscated using some inexpensive masking algorithm,
+-   <u>Packets will be obfuscated using some inexpensive masking algorithm,</u>
     not for confidentiality but to make them less prone to modification
     or inspection by network elements (under research).
 
--   Some alternative to the ***bonding*** process is under research and
+-   <u>Some alternative to the ***bonding*** process</u> is under research and
     will also be part of the wire protocol.
 
 -   ***Topic Discovery*** will be introduced.
@@ -461,8 +463,8 @@ less than k nodes anyway, and other k-buckets may also not yet be fully
 populated, and ***Kademlia*** mandates that k nodes must be returned in
 a FindNode call if the table has them. This means it is difficult to
 guarantee that the k nodes returned adhere to any proximity calculation
-for a given bucket. The proposed solution is to change FindNode yet
-further, so that it accepts the bit distance, or k-bucket number, as the
+for a given bucket. <u>The proposed solution is to change FindNode yet
+further</u>, so that it accepts the bit distance, or k-bucket number, as the
 parameter. The bootstrapping process would then involve iteratively
 asking for the bucket covering the XOR distance between the
 sha256(target id) and sha256(asked node id). The returned results could
@@ -514,8 +516,8 @@ certain topic. It also allows nodes to search for node ids belonging to
 a certain topic. There are still protocol details, such as how
 advertising nodes should be selected (radius selection), to be
 discussed, but these do not necessarily have an impact on the upcoming
-wire protocol. New packets supporting the registration of ads and the
-discovery of ads are being added.\
+wire protocol. <u>New packets supporting the registration of ads and the
+discovery of ads are being added.</u>\
 \
 A more detailed summary of ***topic discovery*** will be provided here
 when the below draft approaches finalisation.
@@ -543,3 +545,25 @@ incentive to activate features such as LES?
 
 <img src="https://raw.githubusercontent.com/wiki/FrankSzendzielarz/devp2p/media/image9.png" width="32" height="32"> Draft topic discovery mechanisms are described
 here: https://github.com/fjl/p2p-drafts/blob/master/discv5-topics.md
+
+Wire Protocol
+-----------
+
+Distilled from the above, the upcoming wire protocol will likely cover:
+
+* An alternative bonding process
+
+* Packet verification process (reduce or remove the possibility to obtain node id from endpoint info alone)
+
+* Possibly mixed id types (different curves)
+
+* Use existing forward compatibility, rather than try to implement a parallel protocol
+
+* Provide ENR records rather than tuples
+
+* Packet obfuscation
+
+* Modify FindNode to seek by bucket, rather than target id
+
+* New packets for ad registration and discovery
+

@@ -357,8 +357,8 @@ will need to be responsible for populating the ***Kademlia*** routing
 table with ***ENR*** s. What about other mechanisms of local additions to
 the routing table? Such as AddPeer? Admin RPC formats?
 
-<img src="https://raw.githubusercontent.com/wiki/FrankSzendzielarz/devp2p/media/image9.png" width="32" height="32"> An ENR specification is here:
-https://github.com/fjl/p2p-drafts/blob/master/discv5-enr.md
+<img src="https://raw.githubusercontent.com/wiki/FrankSzendzielarz/devp2p/media/image9.png" width="32" height="32"> The ENR specification is here:
+https://eips.ethereum.org/EIPS/eip-778
 
 ###  Ethereum 2.0
 

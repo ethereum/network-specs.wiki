@@ -202,7 +202,10 @@ For the purposes of this document, the key aspects of ***Kademlia*** and
     signature.
 
 -   Every packet has an expiration field, which is an absolute
-    timestamp. Clock synchronisation issues can cause packet rejection.
+    timestamp. Clock synchronisation issues can cause packet rejection. 
+    The purpose of the expiration field is to prevent packet replay.
+    The prevalence of synchronization issues means <u>a better packet 
+    replay prevention mechanism is needed.</u>
 
 -   Certain specified packet fields such as the "From" field in a Ping
     are ignored by implementations.

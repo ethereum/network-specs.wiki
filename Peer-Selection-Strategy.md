@@ -1,10 +1,3 @@
-Updated message propagation results: 
-https://docs.google.com/a/ethdev.com/spreadsheets/d/1i9WRNwSdohgQaROKFvA7-wGcV1wI0o3EVQsf1ESVAGQ/edit#gid=0
-
-
-***
-
-
 ## Requirements
 ### Propagation 
 - in a network with `N=10k` participants: messages of size `S=16kbytes` must be received by all nodes in the network in less than `Tmax=8` seconds and should be received in less than `Tavg=6` seconds. Assuming average net upload bandwidth `B=100kbytes/s` the diameter (worst case) of the network must be no more than `Dmax=7`, the average shortest path length should be less than `SPLmax=4.5`. 
